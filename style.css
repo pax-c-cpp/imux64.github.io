@@ -1,0 +1,37 @@
+:root{--bg:#f7f7f4;--fg:#1b1d1f;--muted:#5d6368;--line:#d9dbd6;--accent:#1f6feb;--card:#ffffff}
+@media (prefers-color-scheme:dark){:root{--bg:#15171a;--fg:#eceeef;--muted:#9aa1a7;--line:#2b2f34;--accent:#5aa2ff;--card:#1c1f23}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;padding:16px 0 4px;font-weight:700;font-size:1.2rem;color:var(--fg);text-decoration:none}
+.brand img{width:28px;height:28px;object-fit:contain;display:block}
+.tabs{display:flex;gap:2px;overflow-x:auto}
+.tabs a{padding:10px 16px;color:var(--muted);text-decoration:none;border-bottom:3px solid transparent;white-space:nowrap}
+.tabs a:hover{color:var(--fg)}
+.tabs a[aria-current="page"]{color:var(--fg);font-weight:600;border-bottom-color:var(--accent)}
+main{padding:48px 0 64px}
+h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.1;margin:0 0 16px;letter-spacing:-.02em}
+h1.page{font-size:2rem;margin-bottom:20px}
+h2{font-size:1.4rem;margin:40px 0 12px}
+.lead{color:var(--muted);max-width:56ch;margin:0 0 28px}
+.btn{display:inline-block;background:var(--accent);color:#fff;padding:12px 22px;border-radius:6px;text-decoration:none;font-weight:600}
+.btn.alt{background:transparent;color:var(--fg);border:1px solid var(--line);margin-left:8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px}
+.card p:first-child{margin-top:0}
+.card p:last-child{margin-bottom:0}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 20px;margin:0 0 20px}
+dt{color:var(--muted)}
+dd{margin:0}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.9em;word-break:break-all}
+pre{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px;overflow-x:auto;white-space:pre-wrap;font:14px/1.55 ui-monospace,Menlo,Consolas,monospace}
+.tablewrap{overflow-x:auto;margin:0 0 12px}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{color:var(--muted);font-weight:600}
+ul{padding-left:22px}
+li{margin-bottom:6px}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
